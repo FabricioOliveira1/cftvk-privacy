@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Privacidade — CFTVK</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=DM+Serif+Display:ital@0;1&display=swap');
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg: #F7F5F0;
+    --surface: #FFFFFF;
+    --text: #1A1A18;
+    --muted: #6B6B65;
+    --accent: #1D4E3A;
+    --accent-light: #E1F5EE;
+    --border: rgba(0,0,0,0.08);
+    --radius: 12px;
+  }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.75;
+    font-size: 16px;
+    padding: 0 1rem;
+  }
+
+  .page {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 4rem 0 6rem;
+  }
+
+  header {
+    margin-bottom: 3.5rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .logo-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 2rem;
+  }
+
+  .logo-mark {
+    width: 40px;
+    height: 40px;
+    background: var(--accent);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .logo-mark svg { width: 22px; height: 22px; fill: #fff; }
+
+  .logo-name {
+    font-family: 'DM Serif Display', serif;
+    font-size: 22px;
+    letter-spacing: -0.3px;
+    color: var(--text);
+  }
+
+  h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(28px, 5vw, 40px);
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+    color: var(--text);
+    margin-bottom: 0.75rem;
+  }
+
+  h1 em {
+    font-style: italic;
+    color: var(--accent);
+  }
+
+  .meta {
+    font-size: 13px;
+    color: var(--muted);
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+  }
+
+  .meta span::before {
+    content: '';
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent);
+    vertical-align: middle;
+    margin-right: 6px;
+    margin-bottom: 1px;
+  }
+
+  .toc {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.5rem 1.75rem;
+    margin-bottom: 3rem;
+  }
+
+  .toc-title {
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: var(--muted);
+    margin-bottom: 1rem;
+  }
+
+  .toc ol {
+    list-style: none;
+    counter-reset: toc;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 4px 2rem;
+  }
+
+  .toc li {
+    counter-increment: toc;
+    font-size: 14px;
+  }
+
+  .toc li::before {
+    content: counter(toc, decimal-leading-zero) ". ";
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 500;
+    margin-right: 4px;
+  }
+
+  .toc a {
+    color: var(--text);
+    text-decoration: none;
+  }
+
+  .toc a:hover { color: var(--accent); }
+
+  section {
+    margin-bottom: 2.5rem;
+    scroll-margin-top: 2rem;
+  }
+
+  h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 22px;
+    font-weight: 400;
+    color: var(--text);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .sec-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    background: var(--accent-light);
+    color: var(--accent);
+    border-radius: 50%;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    flex-shrink: 0;
+  }
+
+  p { margin-bottom: 1rem; color: var(--text); }
+  p:last-child { margin-bottom: 0; }
+
+  ul, ol {
+    margin: 0.75rem 0 1rem 0;
+    padding-left: 1.25rem;
+  }
+
+  li { margin-bottom: 0.4rem; }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.25rem 1.5rem;
+    margin: 1.25rem 0;
+  }
+
+  .card-title {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    margin-bottom: 0.75rem;
+  }
+
+  .data-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 10px;
+    margin: 1.25rem 0;
+  }
+
+  .data-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.875rem 1rem;
+  }
+
+  .data-item strong {
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text);
+    margin-bottom: 2px;
+  }
+
+  .data-item span {
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .highlight {
+    background: var(--accent-light);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    padding: 1rem 1.25rem;
+    margin: 1.25rem 0;
+    font-size: 15px;
+  }
+
+  .contact-block {
+    background: var(--accent);
+    color: #fff;
+    border-radius: var(--radius);
+    padding: 1.75rem 2rem;
+    margin-top: 1.25rem;
+  }
+
+  .contact-block p { color: rgba(255,255,255,0.85); margin-bottom: 0.5rem; }
+  .contact-block strong { color: #fff; }
+  .contact-block a { color: #9FE1CB; text-decoration: none; }
+
+  hr {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 3rem 0;
+  }
+
+  footer {
+    font-size: 13px;
+    color: var(--muted);
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid var(--border);
+  }
+
+  @media (max-width: 600px) {
+    .toc ol { grid-template-columns: 1fr; }
+    .data-grid { grid-template-columns: 1fr 1fr; }
+    h1 { font-size: 26px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <div class="logo-row">
+      <div class="logo-mark">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z"/>
+        </svg>
+      </div>
+      <span class="logo-name">CFTVK</span>
+    </div>
+
+    <h1>Política de<br><em>Privacidade</em></h1>
+
+    <div class="meta">
+      <span>Versão 1.0</span>
+      <span>Em vigor a partir de junho de 2026</span>
+      <span>Última atualização: junho de 2026</span>
+    </div>
+  </header>
+
+  <div class="toc">
+    <p class="toc-title">Conteúdo</p>
+    <ol>
+      <li><a href="#s1">Quem somos</a></li>
+      <li><a href="#s2">Dados coletados</a></li>
+      <li><a href="#s3">Como usamos seus dados</a></li>
+      <li><a href="#s4">Compartilhamento</a></li>
+      <li><a href="#s5">Armazenamento e segurança</a></li>
+      <li><a href="#s6">Seus direitos (LGPD)</a></li>
+      <li><a href="#s7">Retenção de dados</a></li>
+      <li><a href="#s8">Crianças e adolescentes</a></li>
+      <li><a href="#s9">Alterações nesta política</a></li>
+      <li><a href="#s10">Contato</a></li>
+    </ol>
+  </div>
+
+  <div class="highlight">
+    Esta Política descreve como o aplicativo <strong>CFTVK</strong> coleta, usa e protege suas informações pessoais, em conformidade com a <strong>Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018)</strong>.
+  </div>
+
+  <!-- 1 -->
+  <section id="s1">
+    <h2><span class="sec-num">1</span> Quem somos</h2>
+    <p>O <strong>CFTVK</strong> é um aplicativo mobile para gestão de boxes de CrossFit, desenvolvido e operado por <strong>Fabricio Oliveira</strong> ("nós", "nosso"). O aplicativo permite que alunos reservem vagas em aulas, realizem check-in e acompanhem seu histórico de treinos, e que administradores gerenciem aulas e presença.</p>
+    <div class="card">
+      <p class="card-title">Controlador dos dados</p>
+      <p><strong>Fabricio Oliveira</strong><br>
+      Responsável pelo aplicativo CFTVK<br>
+      Contato: <a href="mailto:fabricioliveira021@gmail.com">fabricioliveira021@gmail.com</a></p>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="s2">
+    <h2><span class="sec-num">2</span> Dados coletados</h2>
+    <p>Coletamos apenas os dados necessários para o funcionamento do aplicativo. Veja quais são e como são obtidos:</p>
+
+    <div class="card">
+      <p class="card-title">Dados fornecidos por você</p>
+      <div class="data-grid">
+        <div class="data-item"><strong>Nome completo</strong><span>Cadastro na conta</span></div>
+        <div class="data-item"><strong>Endereço de e-mail</strong><span>Login e autenticação</span></div>
+        <div class="data-item"><strong>Perfil</strong><span>Aluno, coach ou admin</span></div>
+        <div class="data-item"><strong>Box vinculado</strong><span>Identificador do seu box</span></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <p class="card-title">Dados gerados pelo uso do app</p>
+      <div class="data-grid">
+        <div class="data-item"><strong>Reservas de aulas</strong><span>Data, horário, aula</span></div>
+        <div class="data-item"><strong>Check-ins</strong><span>Confirmação de presença</span></div>
+        <div class="data-item"><strong>Histórico</strong><span>Frequência e aulas cursadas</span></div>
+        <div class="data-item"><strong>Data de cadastro</strong><span>Timestamp de criação</span></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <p class="card-title">Dados de usuários Wellhub (Gympass)</p>
+      <p style="font-size:14px;color:var(--muted);margin-bottom:0.75rem;">Se você utiliza o aplicativo via integração Wellhub, recebemos os seguintes dados diretamente da plataforma Wellhub, sem intervenção sua:</p>
+      <div class="data-grid">
+        <div class="data-item"><strong>Nome</strong><span>Exibido na lista de presença</span></div>
+        <div class="data-item"><strong>Token único</strong><span>Identificação do usuário Wellhub</span></div>
+        <div class="data-item"><strong>Número da reserva</strong><span>Para cancelamentos</span></div>
+        <div class="data-item"><strong>E-mail</strong><span>Recebido via webhook</span></div>
+      </div>
+    </div>
+
+    <p>Não coletamos dados de localização, câmera, microfone, lista de contatos ou qualquer outro dado sensível do seu dispositivo.</p>
+  </section>
+
+  <!-- 3 -->
+  <section id="s3">
+    <h2><span class="sec-num">3</span> Como usamos seus dados</h2>
+    <p>Seus dados são usados exclusivamente para as finalidades descritas abaixo:</p>
+    <ul>
+      <li><strong>Autenticação:</strong> permitir que você acesse sua conta com segurança.</li>
+      <li><strong>Reservas:</strong> registrar e gerenciar sua vaga em aulas.</li>
+      <li><strong>Check-in:</strong> confirmar sua presença nas aulas.</li>
+      <li><strong>Histórico:</strong> exibir o registro de aulas que você frequentou.</li>
+      <li><strong>Gestão do box:</strong> permitir que administradores visualizem a lista de alunos inscritos e confirmem presenças.</li>
+      <li><strong>Integração Wellhub:</strong> processar reservas e cancelamentos originados pela plataforma Wellhub.</li>
+      <li><strong>Segurança:</strong> monitorar o uso para prevenir abusos e garantir a integridade dos dados.</li>
+    </ul>
+    <p>Não utilizamos seus dados para publicidade, criação de perfis comportamentais ou qualquer finalidade que não esteja listada acima.</p>
+  </section>
+
+  <!-- 4 -->
+  <section id="s4">
+    <h2><span class="sec-num">4</span> Compartilhamento de dados</h2>
+    <p>Não vendemos, alugamos nem comercializamos seus dados pessoais. Compartilhamos informações apenas nas situações abaixo:</p>
+
+    <div class="card">
+      <p class="card-title">Fornecedores de infraestrutura</p>
+      <ul style="font-size:15px;">
+        <li><strong>Google Firebase (Auth + Firestore):</strong> armazenamento de dados e autenticação. Os dados ficam em servidores do Google sob os termos do Firebase.</li>
+        <li><strong>Google Cloud Functions:</strong> processamento de webhooks e integrações.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <p class="card-title">Wellhub (Gympass)</p>
+      <p style="font-size:15px;">Quando uma aula é disponibilizada via Wellhub, compartilhamos com a Wellhub informações sobre a disponibilidade da aula (horário, vagas). Recebemos da Wellhub dados dos usuários que efetuam reservas via plataforma deles. Consulte a <a href="https://wellhub.com/pt-br/politica-de-privacidade/" target="_blank" rel="noopener">Política de Privacidade da Wellhub</a> para entender como ela trata seus dados.</p>
+    </div>
+
+    <div class="card">
+      <p class="card-title">Outros alunos do mesmo box</p>
+      <p style="font-size:15px;">Seu nome e status de reserva podem ser visíveis para outros alunos inscritos na mesma aula, conforme a funcionalidade do aplicativo. Isso é necessário para o funcionamento do sistema de vagas.</p>
+    </div>
+
+    <p>Todos os fornecedores são contratados com cláusulas de proteção de dados compatíveis com a LGPD.</p>
+  </section>
+
+  <!-- 5 -->
+  <section id="s5">
+    <h2><span class="sec-num">5</span> Armazenamento e segurança</h2>
+    <p>Seus dados são armazenados no <strong>Firebase Firestore</strong> (Google), com as seguintes medidas de segurança:</p>
+    <ul>
+      <li>Autenticação obrigatória para qualquer acesso aos dados (Firebase Auth).</li>
+      <li>Regras de segurança no Firestore que garantem que cada usuário acesse apenas seus próprios dados.</li>
+      <li>Administradores têm acesso somente aos dados do box ao qual estão vinculados.</li>
+      <li>Comunicação criptografada via HTTPS/TLS em todas as transferências.</li>
+      <li>Webhooks Wellhub validados por assinatura HMAC-SHA1 para garantir autenticidade.</li>
+    </ul>
+    <p>Os servidores do Firebase ficam nos Estados Unidos. O Google adota salvaguardas adequadas para transferências internacionais de dados, incluindo cláusulas contratuais padrão.</p>
+  </section>
+
+  <!-- 6 -->
+  <section id="s6">
+    <h2><span class="sec-num">6</span> Seus direitos (LGPD)</h2>
+    <p>A Lei Geral de Proteção de Dados garante a você os seguintes direitos em relação aos seus dados pessoais:</p>
+    <div class="data-grid">
+      <div class="data-item"><strong>Acesso</strong><span>Confirmar e acessar seus dados</span></div>
+      <div class="data-item"><strong>Correção</strong><span>Corrigir dados incompletos ou errados</span></div>
+      <div class="data-item"><strong>Exclusão</strong><span>Solicitar a eliminação dos seus dados</span></div>
+      <div class="data-item"><strong>Portabilidade</strong><span>Receber seus dados em formato estruturado</span></div>
+      <div class="data-item"><strong>Oposição</strong><span>Opor-se a tratamento indevido</span></div>
+      <div class="data-item"><strong>Revogação</strong><span>Revogar consentimento a qualquer momento</span></div>
+    </div>
+    <p>Para exercer qualquer um desses direitos, entre em contato pelo e-mail indicado na seção 10. Responderemos em até <strong>15 dias úteis</strong>.</p>
+    <p>Você também pode registrar reclamações junto à <strong>Autoridade Nacional de Proteção de Dados (ANPD)</strong> em <a href="https://www.gov.br/anpd" target="_blank" rel="noopener">www.gov.br/anpd</a>.</p>
+  </section>
+
+  <!-- 7 -->
+  <section id="s7">
+    <h2><span class="sec-num">7</span> Retenção de dados</h2>
+    <p>Mantemos seus dados pelo tempo necessário para as finalidades descritas nesta política:</p>
+    <ul>
+      <li><strong>Dados de conta:</strong> enquanto sua conta estiver ativa. Após solicitação de exclusão, os dados são removidos em até 30 dias.</li>
+      <li><strong>Histórico de reservas e check-ins:</strong> mantido enquanto você for usuário ativo, para permitir a visualização do histórico.</li>
+      <li><strong>Dados Wellhub:</strong> reservas são mantidas enquanto a aula não tiver ocorrido; após a aula, o histórico é mantido conforme a regra acima.</li>
+      <li><strong>Obrigações legais:</strong> podemos manter dados por prazo maior quando exigido por lei.</li>
+    </ul>
+  </section>
+
+  <!-- 8 -->
+  <section id="s8">
+    <h2><span class="sec-num">8</span> Crianças e adolescentes</h2>
+    <p>O CFTVK <strong>não é direcionado a menores de 18 anos</strong> e não coleta intencionalmente dados de crianças ou adolescentes. Se tomarmos conhecimento de que coletamos dados de um menor sem o devido consentimento parental, excluiremos essas informações imediatamente.</p>
+    <p>Se você acredita que coletamos dados de um menor indevidamente, entre em contato conosco pelo e-mail da seção 10.</p>
+  </section>
+
+  <!-- 9 -->
+  <section id="s9">
+    <h2><span class="sec-num">9</span> Alterações nesta política</h2>
+    <p>Podemos atualizar esta Política de Privacidade periodicamente. Quando houver alterações relevantes, notificaremos você por meio de aviso no aplicativo ou por e-mail, com pelo menos <strong>15 dias de antecedência</strong> antes da entrada em vigor das mudanças.</p>
+    <p>A versão mais atualizada estará sempre disponível nesta página. O uso continuado do aplicativo após as alterações implica aceitação da nova política.</p>
+  </section>
+
+  <!-- 10 -->
+  <section id="s10">
+    <h2><span class="sec-num">10</span> Contato</h2>
+    <p>Se você tiver dúvidas, solicitações ou reclamações relacionadas a esta Política de Privacidade ou ao tratamento dos seus dados pessoais, entre em contato:</p>
+    <div class="contact-block">
+      <p><strong>Fabricio Oliveira</strong></p>
+      <p>Responsável pelo CFTVK e Encarregado de Dados (DPO)</p>
+      <p style="margin-top:1rem;">E-mail: <a href="mailto:fabricioliveira021@gmail.com">fabricioliveira021@gmail.com</a></p>
+      <p>Prazo de resposta: até 15 dias úteis</p>
+    </div>
+  </section>
+
+  <hr>
+
+  <footer>
+    <p>CFTVK — Sistema de Gestão para Boxes de CrossFit</p>
+    <p style="margin-top:4px;">Esta política está em conformidade com a LGPD (Lei nº 13.709/2018) e com os requisitos do Google Play e Apple App Store.</p>
+  </footer>
+
+</div>
+</body>
+</html>
